@@ -373,4 +373,4 @@ A：可以，但 154 MB 单文件会消耗 LFS 免费额度（1 GB 存储/月）
 
 ## License
 
-MIT © 2026 Chen Weiyong
+MIT
